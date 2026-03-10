@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<body>
+
+<div class="contenedor">
+
+<div class="historial">
+
+<h3>Historial</h3>
+
+<ul id="listaHistorial"></ul>
+
+<button onclick="borrarHistorial()" class="basura">Borrar</button>
+
+</div>
+
+
+<div class="calculadora">
+
+<input type="text" id="pantalla" disabled>
+
+<div class="botones">
+
+<button onclick="mostrarEspeciales()">ƒx</button>
+<button class="borrar" onclick="borrar()">C</button>
+<button class="operador" onclick="agregar('/')">÷</button>
+<button class="operador" onclick="agregar('*')">×</button>
+
+<button onclick="agregar('7')">7</button>
+<button onclick="agregar('8')">8</button>
+<button onclick="agregar('9')">9</button>
+<button class="operador" onclick="agregar('-')">-</button>
+
+<button onclick="agregar('4')">4</button>
+<button onclick="agregar('5')">5</button>
+<button onclick="agregar('6')">6</button>
+<button class="operador" onclick="agregar('+')">+</button>
+
+<button onclick="agregar('1')">1</button>
+<button onclick="agregar('2')">2</button>
+<button onclick="agregar('3')">3</button>
+<button class="igual" onclick="calcular()">=</button>
+
+<button onclick="agregar('0')">0</button>
+
+</div>
+
+<div id="especiales" class="especiales">
+
+<button onclick="agregar('(')">(</button>
+<button onclick="agregar(')')">)</button>
+<button onclick="agregar('%')">%</button>
+<button onclick="agregar('**')">^</button>
+<button onclick="raiz()">√</button>
+<button onclick="agregar('3.1416')">π</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
